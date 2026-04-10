@@ -1,0 +1,8 @@
+services:
+  web:
+    ports:
+      - "${APP_PORT}:${APP_PORT}"
+    environment:
+      - PORT=${APP_PORT}
+      - MODE=${APP_MODE}
+      - WORKERS=${WORKERS}

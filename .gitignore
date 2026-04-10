@@ -1,0 +1,3 @@
+.venv/
+/nlp_haystack_search.egg-info/
+/output.txt
